@@ -131,6 +131,18 @@
   .btn-outline{ border-color:rgba(255,255,255,0.35); color:#fff; }
   .btn-outline:hover{ border-color:#fff; background:rgba(255,255,255,0.06); }
 
+  .hero-photo-wrap{
+    display:flex; justify-content:center;
+    margin-bottom:22px;
+  }
+  .hero-photo{
+    width:132px; height:132px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid rgba(255,255,255,0.25);
+    box-shadow:0 12px 32px -8px rgba(0,0,0,0.4);
+  }
+
   .hero-card{
     background:rgba(255,255,255,0.06);
     border:1px solid rgba(255,255,255,0.14);
@@ -385,6 +397,9 @@
         </div>
       </div>
       <div class="hero-card">
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="photo.jpg" alt="Ganesh Krishna">
+        </div>
         <div class="hero-card-label">Currently</div>
         <div class="hero-card-row"><span>Role</span><span>System Engineer, GAT</span></div>
         <div class="hero-card-row"><span>Company</span><span>Volvo Trucks</span></div>
